@@ -13,6 +13,7 @@ Do you know when you need to do something that will take a lot of time and you a
 | [cut-bootleg](cut-bootleg/) | Cuts a big bootleg/concert audio file into individual song files using a tracklist text file, tagging each with title/artist/album/track number. |
 | [normalize-volume](normalize-volume/) | Loudness-normalizes a folder of songs (mp3, m4a, aac, flac, wav, ...) to a consistent volume, re-encoding at the best quality per format and preserving metadata/cover art. |
 | [rename-by-tags](rename-by-tags/) | Renames every audio file in a folder to `NN - Title.ext` from its own track number and title tags, with a dry run by default. |
+| [to-alac](to-alac/) | Converts every file of a given lossless format (flac, wav, aiff, ape, ...) in a folder to Apple Lossless (.m4a), bit-identical, keeping tags and cover art. |
 
 ## License
 
